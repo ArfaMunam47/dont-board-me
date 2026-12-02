@@ -1,6 +1,6 @@
 import { cleanup, fireEvent, render, screen } from '@testing-library/react';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
-import { Services, ContactSection, CompleteFooter } from '@/components/dog-sections';
+import { Services, ContactSection, CompleteFooter, FinalCallToAction } from '@/components/dog-sections';
 import { DogHomepage } from '@/components/dog-homepage';
 import { CustomerStories, HowItWorks, PersonalCare } from '@/components/dog-process-scenes';
 
@@ -76,10 +76,10 @@ describe('Customer stories scene', () => {
 
 describe('Illustrated scene variety', () => {
   it('uses a distinct dog illustration for every service, process card, care scene, and final call to action', () => {
-    render(<><Services /><HowItWorks /><PersonalCare /></>);
-    const art = Array.from(document.querySelectorAll('.slide-dog, .journey-art img, .care-scene-dog img'));
+    render(<><Services /><HowItWorks /><PersonalCare /><FinalCallToAction /></>);
+    const art = Array.from(document.querySelectorAll('.slide-dog, .journey-art img, .care-scene-dog img, .cta-dog'));
     const sources = art.map(image => image.getAttribute('src'));
-    expect(sources).toHaveLength(8);
+    expect(sources).toHaveLength(9);
     expect(new Set(sources).size).toBe(sources.length);
   });
 });

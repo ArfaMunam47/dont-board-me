@@ -35,3 +35,8 @@
 - [x] Give card 04 its own leaping-dog illustration and align card 03 wording with the brief.
 - [x] Add directional card entrances, hover lift, faster heading fade during the scroll choreography.
 - [x] Verify resting, animated, mobile-entrance, hover, overflow, reduced motion, and tests.
+
+# Final motion and visual refinement
+- [x] Coordinate scroll-based service changes, process-card release, and the cream-and-blue care reveal without locking scroll.
+- [x] Replace repeated service, process, care, and CTA dog art with distinct illustrations in the established drawing style.
+- [x] Verify desktop/mobile transitions, reduced motion, image loading, no horizontal overflow, and the full experience test suite.
