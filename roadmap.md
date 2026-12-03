@@ -40,3 +40,9 @@
 - [x] Coordinate scroll-based service changes, process-card release, and the cream-and-blue care reveal without locking scroll.
 - [x] Replace repeated service, process, care, and CTA dog art with distinct illustrations in the established drawing style.
 - [x] Verify desktop/mobile transitions, reduced motion, image loading, no horizontal overflow, and the full experience test suite.
+
+# Reference-led website completion
+- [ ] Replace the hero dog with reference-matched line-art while preserving its headline and layout.
+- [ ] Align the numbered process sequence and section copy with the latest brief without removing real service destinations.
+- [ ] Polish the whole-page transitions, responsive spacing, and scroll motion to match the supplied video.
+- [ ] Verify navigation, enquiry behavior, images, reduced motion, narrow screens, tests, and build diagnostics.
