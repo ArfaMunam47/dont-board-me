@@ -79,7 +79,7 @@ describe('Illustrated scene variety', () => {
     render(<><Services /><HowItWorks /><PersonalCare /><FinalCallToAction /></>);
     const art = Array.from(document.querySelectorAll('.slide-dog, .journey-art img, .care-scene-dog img, .cta-dog'));
     const sources = art.map(image => image.getAttribute('src'));
-    expect(sources).toHaveLength(9);
+    expect(sources).toHaveLength(8);
     expect(new Set(sources).size).toBe(sources.length);
   });
 });

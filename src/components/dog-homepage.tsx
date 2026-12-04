@@ -1,7 +1,7 @@
 import { useRef, useState } from 'react';
 import { ArrowDown, ArrowUpRight, Menu, X, Heart, PawPrint } from 'lucide-react';
 import { Button } from '@/components/ui/button';
-import sittingDog from '@/assets/sitting-dog.png';
+import heroLineDog from '@/assets/hero-line-dog-refined.png';
 import runningDog from '@/assets/running-dog.png';
 import { Services, FinalCallToAction, ContactSection, CompleteFooter, Reveal } from '@/components/dog-sections';
 import { HowItWorks, PersonalCare, CustomerStories } from '@/components/dog-process-scenes';
@@ -34,7 +34,7 @@ function HeroSection() {
     <div className="hero-stage">
       <div className="hero-circle" aria-hidden="true" />
       <h1 id="hero-title" className="hero-headline"><span className="headline-left">A TIRED<br />DOG IS</span><span className="headline-right">A HAPPY<br />DOG!</span></h1>
-      <div className="hero-dog"><img src={sittingDog} width={1024} height={1024} alt="A shaggy white dog with a curious head tilt and a red leash" fetchPriority="high" /></div>
+      <div className="hero-dog"><img src={heroLineDog} width={1024} height={1024} alt="A bold hand-drawn portrait of a shaggy dog with a red leash" fetchPriority="high" /></div>
       <Spark className="hero-spark" />
       <span className="little-note">BIG WALKS.<br />EVEN BIGGER LOVE.</span>
       <div className="hero-caption"><span className="tiny-rule" /><p>Your dog’s favorite people.<br />After you, of course.</p><Button asChild className="club-button"><a href="#our-world">EXPLORE OUR WORLD <ArrowUpRight /></a></Button></div>
@@ -50,7 +50,7 @@ function BrandIntroduction() {
     <div className="section-eyebrow"><span>GOOD DOGS. GREAT COMPANY.</span><span>01 / THE GOOD LIFE</span></div>
     <Reveal className="intro-layout">
       <div className="intro-art"><div className="intro-orbit" aria-hidden="true" /><img src={runningDog} width={1536} height={1024} loading="lazy" alt="A happy hand-drawn dog running with its red leash trailing behind" /><span className="handwritten intro-note">life’s better<br />with a dog.</span><Spark className="intro-spark" /></div>
-      <div className="intro-copy"><h2 id="intro-title">MORE THAN<br />JUST A<br /><span>GOOD BOY.</span></h2><p>Every dog deserves a day filled with movement, sniffing, exploring, and a little extra love. We make everyday adventures part of your dog’s happiest routine.</p><a href="#our-world" className="text-link">A LITTLE LOVE GOES A LONG WAY <ArrowUpRight /></a></div>
+      <div className="intro-copy"><h2 id="intro-title">MORE THAN<br />JUST A<br /><span>WALK.</span></h2><p>Every dog deserves a day filled with movement, sniffing, exploring, and a little extra love. We make everyday adventures part of your dog’s happiest routine.</p><a href="#our-world" className="text-link">A LITTLE LOVE GOES A LONG WAY <ArrowUpRight /></a></div>
     </Reveal>
     <div className="intro-bottom"><span>FOR THE TAIL-WAGGERS. THE SNIFFERS. THE SOFA-SNUGGLERS.</span><PawPrint aria-hidden="true" /><span>AND EVERY GOOD DOG IN BETWEEN.</span></div>
   </section>;

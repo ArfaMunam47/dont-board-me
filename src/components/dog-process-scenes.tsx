@@ -3,16 +3,14 @@ import { ArrowUpRight, Heart, PawPrint } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import greetingDog from '@/assets/process-greeting-dog.png';
 import sniffingDog from '@/assets/process-sniffing-dog.png';
-import quirksDog from '@/assets/process-quirks-dog.png';
 import playingDog from '@/assets/playing-dog.png';
 import careStandingDog from '@/assets/care-standing-dog.png';
 import { useSceneEntrances } from '@/hooks/use-scene-entrances';
 
 const processCards = [
-  { number: '01', label: 'SAY HELLO', title: <>FIRST, WE GET<br />TO KNOW YOU.</>, copy: 'Tell us about your dog, their personality, their routine, and the little things that make them special.', image: greetingDog, alt: 'A shaggy dog stepping forward to greet someone', tone: 'paper', note: 'hello, you.' },
+  { number: '01', label: 'SAY HELLO', title: <>FIRST, WE GET<br />TO KNOW YOU.</>, copy: 'Tell us about your dog, their personality, their routines, and all the little things that make them special.', image: greetingDog, alt: 'A shaggy dog stepping forward to greet someone', tone: 'paper', note: 'hello, you.' },
   { number: '02', label: 'FIND YOUR FIT', title: <>LET’S FIND<br />THEIR THING.</>, copy: 'Choose the walking or visiting routine that makes the most sense for your dog’s day.', image: sniffingDog, alt: 'A fluffy dog following an interesting scent on a walk', tone: 'rose', note: 'their kind of day.' },
-  { number: '03', label: 'THE LITTLE THINGS', title: <>THEIR WORLD.<br />THEIR WAY.</>, copy: 'Every dog is different. We make room for their personality, favorite activities, and little habits.', image: quirksDog, alt: 'A playful dog rolling over with its paws in the air', tone: 'blue', note: 'just like home.' },
-  { number: '04', label: 'GOOD DAYS BEGIN', title: <>ADVENTURES<br />AWAIT.</>, copy: 'More exploring, more companionship, and more very good days.', image: playingDog, alt: 'A joyful dog leaping mid-air with its red leash trailing behind', tone: 'pink', note: 'off we go!' },
+  { number: '03', label: 'GOOD DAYS BEGIN', title: <>GOOD DAYS<br />BEGIN.</>, copy: 'Your dog gets the attention, adventures, and care that feel right for their day.', image: playingDog, alt: 'A joyful dog leaping mid-air with its red leash trailing behind', tone: 'pink', note: 'off we go!' },
 ];
 
 function Star({ className }: { className: string }) {
@@ -50,7 +48,7 @@ export function HowItWorks() {
       section.style.setProperty('--scene-release', release.toFixed(3));
       if (sticky) {
         cards.forEach((card, index) => {
-          const arrival = Math.min(1, Math.max(0, (progress - index * 0.17) / 0.27));
+          const arrival = Math.min(1, Math.max(0, (progress - index * 0.2) / 0.28));
           const eased = 1 - Math.pow(1 - arrival, 3);
           card.style.setProperty('--card-lift', `${(1 - eased) * (window.innerHeight + 420)}px`);
           card.style.setProperty('--card-turn', `${(1 - eased) * (index % 2 ? 13 : -13)}deg`);

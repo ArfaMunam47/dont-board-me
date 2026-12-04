@@ -189,13 +189,13 @@ h1,h2,h3,.wordmark { font-family: var(--font-display); font-weight: 700; letter-
 .club-button:hover { transform: translateY(-3px); }
 .mobile-menu { display: none; }
 .hero-stage { max-width: 1440px; margin: auto; height: 650px; position: relative; }
-.hero-circle { position: absolute; width: 530px; height: 530px; top: 58px; left: calc(50% - 265px); border-radius: 48% 52% 45% 55% / 53% 49% 51% 47%; background: var(--secondary); transform: rotate(-12deg); }
+.hero-circle { position: absolute; width: 530px; height: 530px; top: 58px; left: calc(50% - 265px); border-radius: 48% 52% 45% 55% / 53% 49% 51% 47%; background: var(--secondary); transform: rotate(-12deg); animation: circle-in .8s .04s cubic-bezier(.22,1,.36,1) both; }
 .hero-headline { color: var(--primary); font-size: 122px; line-height: .91; font-weight: 700; }
 .headline-left { position: absolute; top: 75px; left: 5%; z-index: 2; animation: rise-in .7s both; }
 .headline-right { position: absolute; right: 5%; top: 255px; text-align: right; z-index: 2; animation: rise-in .7s .12s both; }
 .hero-dog { position: absolute; width: 665px; height: 665px; top: -9px; left: calc(50% - 332px); z-index: 3; pointer-events: none; animation: dog-in .9s .08s both; }
 .hero-dog img { width: 100%; height: 100%; object-fit: contain; animation: dog-idle 7s 1s ease-in-out infinite; }
-.hero-spark { position: absolute; top: 34px; left: 65%; width: 56px; height: 56px; color: var(--primary); transform: rotate(12deg); }
+.hero-spark { position: absolute; top: 34px; left: 65%; width: 56px; height: 56px; color: var(--primary); transform: rotate(12deg); animation: spark-in .6s .35s both, spark-drift 5s 1s ease-in-out infinite; }
 .little-note { position: absolute; top: 186px; right: 7%; color: var(--primary); font-size: 10px; line-height: 1.35; text-align: right; font-weight: 600; }
 .hero-caption { position: absolute; left: 5.3%; top: 375px; z-index: 4; }
 .tiny-rule { display: block; width: 32px; height: 2px; background: var(--primary); margin-bottom: 18px; }
@@ -255,6 +255,9 @@ h1,h2,h3,.wordmark { font-family: var(--font-display); font-weight: 700; letter-
 @keyframes rise-in { from { opacity: 0; transform: translateY(18px); } to { opacity: 1; transform: translateY(0); } }
 @keyframes dog-in { from { opacity: 0; transform: scale(.96) translateY(10px); } to { opacity: 1; transform: scale(1) translateY(0); } }
 @keyframes dog-idle { 0%,100% { transform: translateY(0) rotate(0); } 50% { transform: translateY(-6px) rotate(.6deg); } }
+@keyframes circle-in { from { opacity: 0; transform: scale(.9) rotate(-12deg); } to { opacity: 1; transform: scale(1) rotate(-12deg); } }
+@keyframes spark-in { from { opacity: 0; scale: .75; } to { opacity: 1; scale: 1; } }
+@keyframes spark-drift { 0%,100% { translate: 0 0; } 50% { translate: 0 -6px; } }
 @media (min-width: 1450px) { .hero-stage { height: 700px; } .hero-headline { font-size: 140px; } .hero-dog { width: 710px; height: 710px; left: calc(50% - 355px); } .hero-circle { width: 590px; height: 590px; left: calc(50% - 295px); } .headline-right { top: 280px; } .hero-caption { top: 410px; } }
 @media (max-width: 1100px) and (min-width: 701px) { .hero-headline { font-size: 100px; } .hero-dog { width: 590px; height: 590px; left: calc(50% - 295px); top: 30px; } .hero-circle { width: 450px; height: 450px; left: calc(50% - 225px); top: 100px; } .headline-right { top: 285px; } .hero-stage { height: 640px; } .intro-copy h2 { font-size: 72px; } .intro-art { height: 360px; } .nav-links { gap: 22px; } }
 @media (max-width: 700px) {
@@ -569,11 +572,11 @@ h1,h2,h3,.wordmark { font-family: var(--font-display); font-weight: 700; letter-
 .journey-heading h2 { font-size: 100px; line-height: 1; font-weight: 800; }
 .journey-heading .handwritten { display: inline-block; font-size: 23px; margin-top: 20px; transform: rotate(-6deg); }
 .journey-star { width: 42px; height: 42px; position: absolute; top: -20px; right: 15%; transform: rotate(12deg); }
-.journey-deck { display: flex; align-items: flex-start; justify-content: center; width: 100%; max-width: 1250px; margin: 0 auto 70px; padding: 0; list-style: none; position: relative; perspective: 1200px; }
-.journey-card { --rest-turn: -5deg; --enter-x: -70px; --enter-y: 30px; --enter-turn: -9deg; z-index: 4; background: var(--paper); flex: 0 0 25%; max-width: 312px; margin-right: -8px; padding: 22px 20px 12px; border: 1px solid var(--paper); border-radius: 3px; box-shadow: var(--journey-shadow); transform: rotate(var(--rest-turn)); position: relative; transform-origin: 50% 80%; }
+.journey-deck { display: flex; align-items: flex-start; justify-content: center; width: 100%; max-width: 1170px; margin: 0 auto 70px; padding: 0; list-style: none; position: relative; perspective: 1200px; }
+.journey-card { --rest-turn: -5deg; --enter-x: -70px; --enter-y: 30px; --enter-turn: -9deg; z-index: 4; background: var(--paper); flex: 0 0 33.333%; max-width: 390px; margin-right: -8px; padding: 22px 20px 12px; border: 1px solid var(--paper); border-radius: 3px; box-shadow: var(--journey-shadow); transform: rotate(var(--rest-turn)); position: relative; transform-origin: 50% 80%; }
 .journey-card:nth-child(2) { --rest-turn: 2.5deg; --enter-x: 90px; --enter-y: 58px; --enter-turn: 10deg; z-index: 3; margin-top: 46px; }
 .journey-card:nth-child(3) { --rest-turn: -3.5deg; --enter-x: -100px; --enter-y: 44px; --enter-turn: -8deg; z-index: 2; margin-top: 14px; margin-left: 18px; }
-.journey-card:nth-child(4) { --rest-turn: 5deg; --enter-x: 80px; --enter-y: 36px; --enter-turn: 11deg; z-index: 1; margin-top: 62px; margin-right: 0; }
+.journey-card:nth-child(3) { margin-right: 0; }
 .journey-card-top { display: flex; align-items: center; justify-content: space-between; font-size: 8px; font-weight: 700; gap: 10px; }
 .journey-card-top svg { width: 15px; height: 15px; }
 .journey-card h3 { font-size: 33px; line-height: .95; margin-top: 18px; font-weight: 800; }
@@ -593,7 +596,7 @@ h1,h2,h3,.wordmark { font-family: var(--font-display); font-weight: 700; letter-
 }
 .journey-bottom { position: relative; display: flex; align-items: center; justify-content: space-between; gap: 25px; font-size: 9px; font-weight: 600; }
 @media (min-width: 901px) and (min-height: 820px) and (prefers-reduced-motion: no-preference) {
- .journey-section.journey-animated { height: 340vh; }
+ .journey-section.journey-animated { height: 300vh; }
  .journey-animated .journey-stage { position: sticky; top: 0; height: 100vh; min-height: 650px; padding-top: 30px; }
  .journey-animated .journey-heading { position: absolute; left: 0; right: 0; top: 39%; margin: 0; opacity: var(--heading-fade,1); }
  .journey-animated .journey-deck { position: absolute; left: 5%; top: calc(50% - 240px); width: 90%; margin: 0; }
@@ -646,6 +649,7 @@ h1,h2,h3,.wordmark { font-family: var(--font-display); font-weight: 700; letter-
  .journey-deck { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 24px 12px; margin-bottom: 50px; padding: 0 8px; }
  .journey-card:nth-child(n) { max-width: none; margin: 0; padding: 20px 16px 12px; transform: rotate(-2deg); }
  .journey-card:nth-child(even) { transform: rotate(3deg); margin-top: 20px; }
+ .journey-card:nth-child(3) { grid-column: 1 / -1; width: min(60%,390px); justify-self: center; }
  .journey-card h3 { font-size: 32px; } .journey-card p { min-height: 90px; } .journey-art { height: 170px; }
  .journey-bottom { font-size: 8px; } .journey-bottom > span { max-width: 250px; line-height: 1.6; }
  .care-scene-title { padding: 100px 7% 125px; } .care-scene-title h2 { font-size: 75px; } .care-scene-heart { top: 55px; right: 12%; }
@@ -656,6 +660,7 @@ h1,h2,h3,.wordmark { font-family: var(--font-display); font-weight: 700; letter-
  .journey-heading h2 { font-size: 49px; } .journey-heading .handwritten { font-size: 21px; }
  .journey-deck { grid-template-columns: minmax(0,1fr); gap: 30px; max-width: 330px; padding: 0 10px; }
  .journey-card:nth-child(n) { margin: 0; padding: 23px 22px 15px; }
+ .journey-card:nth-child(3) { grid-column: auto; width: auto; }
  .journey-card h3 { font-size: 38px; } .journey-card p { min-height: 0; font-size: 12px; } .journey-number { font-size: 63px; } .journey-art { height: 200px; }
  .journey-bottom { align-items: flex-start; } .journey-bottom > span { max-width: 145px; }
  .care-scene-title { padding: 100px 5% 110px; } .care-scene-title h2 { font-size: 53px; } .care-scene-title .eyebrow { font-size: 8px; }
