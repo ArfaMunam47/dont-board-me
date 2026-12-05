@@ -42,7 +42,7 @@
 - [x] Verify desktop/mobile transitions, reduced motion, image loading, no horizontal overflow, and the full experience test suite.
 
 # Reference-led website completion
-- [ ] Replace the hero dog with reference-matched line-art while preserving its headline and layout.
-- [ ] Align the numbered process sequence and section copy with the latest brief without removing real service destinations.
-- [ ] Polish the whole-page transitions, responsive spacing, and scroll motion to match the supplied video.
-- [ ] Verify navigation, enquiry behavior, images, reduced motion, narrow screens, tests, and build diagnostics.
+- [x] Replace the hero dog with reference-matched line-art while preserving its headline and layout.
+- [x] Align the numbered process sequence and section copy with the latest brief without removing real service destinations.
+- [x] Polish the whole-page transitions, responsive spacing, and scroll motion to match the supplied video.
+- [x] Verify navigation, enquiry behavior, images, reduced motion, narrow screens, tests, and build diagnostics.
